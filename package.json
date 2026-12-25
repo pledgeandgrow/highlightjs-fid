@@ -1,0 +1,51 @@
+{
+  "name": "highlightjs-fid",
+  "version": "0.1.0",
+  "description": "Fid (Fides) language grammar for Highlight.js",
+  "type": "module",
+  "main": "dist/fid.cjs",
+  "module": "dist/fid.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/fid.es.js",
+      "require": "./dist/fid.cjs"
+    }
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "pretest": "npm run build",
+    "test": "mocha",
+    "test-markup": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pledgeandgrow/highlightjs-fid.git"
+  },
+  "keywords": [
+    "highlight.js",
+    "highlightjs",
+    "syntax",
+    "fides",
+    "fid"
+  ],
+  "author": "Mehdi Berel <mehdi-berel@users.noreply.github.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/pledgeandgrow/highlightjs-fid/issues"
+  },
+  "homepage": "https://github.com/pledgeandgrow/highlightjs-fid#readme",
+  "peerDependencies": {
+    "highlight.js": "^11.11.0"
+  },
+  "devDependencies": {
+    "glob": "^11.0.0",
+    "highlight.js": "^11.11.1",
+    "mocha": "^11.2.2",
+    "rollup": "^4.0.2",
+    "should": "^13.2.3"
+  }
+}

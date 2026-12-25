@@ -1,0 +1,13 @@
+<span class="hljs-keyword">use</span> core<span class="hljs-punctuation">;</span>
+<span class="hljs-keyword">use</span> vec <span class="hljs-meta">with { Alloc }</span><span class="hljs-punctuation">;</span>
+
+<span class="hljs-comment">// compute squares</span>
+<span class="hljs-keyword">fn</span> main<span class="hljs-punctuation">(</span><span class="hljs-punctuation">)</span> <span class="hljs-operator">-&gt;</span> <span class="hljs-built_in">i64</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-keyword">val</span> xs<span class="hljs-punctuation">:</span> <span class="hljs-title class_">Vec</span><span class="hljs-operator">&lt;</span><span class="hljs-built_in">i64</span><span class="hljs-operator">&gt;</span> <span class="hljs-operator">=</span> <span class="hljs-title class_">Vec::new</span><span class="hljs-punctuation">(</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">;</span>
+    xs<span class="hljs-punctuation">.</span>push<span class="hljs-punctuation">(</span><span class="hljs-number">1</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">;</span> xs<span class="hljs-punctuation">.</span>push<span class="hljs-punctuation">(</span><span class="hljs-number">2</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">;</span>
+    <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> xs <span class="hljs-punctuation">{</span>
+        <span class="hljs-built_in">println</span><span class="hljs-punctuation">(</span><span class="hljs-string">f&quot;<span class="hljs-subst">{x}</span> squared is <span class="hljs-subst">{x * x}</span>&quot;</span><span class="hljs-punctuation">)</span><span class="hljs-punctuation">;</span>
+    <span class="hljs-punctuation">}</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span><span class="hljs-punctuation">;</span>
+<span class="hljs-punctuation">}</span>
+

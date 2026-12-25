@@ -1,0 +1,12 @@
+use core;
+use vec with { Alloc };
+
+// compute squares
+fn main() -> i64 {
+    val xs: Vec<i64> = Vec::new();
+    xs.push(1); xs.push(2);
+    for x in xs {
+        println(f"{x} squared is {x * x}");
+    }
+    return 0;
+}
